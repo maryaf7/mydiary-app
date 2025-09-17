@@ -1,0 +1,184 @@
+/* Reset and layout */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5f0ff 0%, #e6f5ff 50%, #fff0f5 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Angry mode styling */
+body.angry {
+  background-color: #2b2b2b;
+  color: #ff4444;
+}
+
+body.angry h1,
+body.angry h2 {
+  color: #ff4444;
+}
+
+body.angry button {
+  background-color: #ff4444;
+  color: white;
+}
+
+body.angry button:hover {
+  background-color: #cc0000;
+}
+
+body.angry textarea,
+body.angry input {
+  background-color: #333;
+  color: #fff;
+  border: 1px solid #ff4444;
+}
+
+/* Diary container */
+.diary-container {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 450px;
+  border: 3px solid #ffd6e7;
+  position: relative;
+  overflow: hidden;
+}
+
+.diary-container::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 8px;
+  background: linear-gradient(90deg, #ffb6c1, #add8e6, #d8bfd8, #98fb98);
+  border-radius: 24px 24px 0 0;
+}
+
+/* Header */
+.diary-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.diary-icon {
+  width: 80px; height: 80px;
+  margin: 0 auto 15px;
+  background: linear-gradient(135deg, #ffb6c1, #d8bfd8);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  border: 3px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.diary-icon svg {
+  width: 40px; height: 40px;
+  fill: white;
+}
+
+h1 {
+  color: #6a5acd;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+/* Inputs only */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 16px;
+  border: 2px solid #e6e6fa;
+  font-size: 14px;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #d8bfd8;
+  background: white;
+  box-shadow: 0 4px 12px rgba(216, 191, 216, 0.3);
+}
+button {
+ margin-right: 15px;
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  background: linear-gradient(to right, #f6abb6, #d6a4a4);
+  color: white;
+  transition: 0.3s ease;
+  min-width: 100px;
+  text-align: center;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Button row (Save + Edit beside each other) */
+.button-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin: 20px 0;
+
+}
+
+
+
+
+
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.tabs button {
+  width: auto;
+  padding: 8px 12px;
+}
+
+/* Tab content */
+.tab-content {
+  display: none;
+}
+.tab-content.active {
+  display: block;
+}
+
+/* Entry display */
+.entry {
+  border-top: 1px solid #ddd;
+  padding-top: 1em;
+  margin-top: 1em;
+  text-align: left;
+}
+
+/*#partnerBox {
+  display: none;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Diary</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+
+    <!-- Diary Page -->
+    <div id="diary-page" class="page">
+      <h1>My Diary</h1>
+      <div class="tabs">
+        <button onclick="showTab('write')">Write Today</button>
+        <button onclick="showTab('view')">View by Date</button>
+        <a href="angry.html"><button type="button">Angry Mode</button></a>
+        <a href="logout.php"><button type="button">Logout</button></a>
+      </div> 
+
+      <!-- Write Today’s Diary -->
+      <div id="write" class="tab-content active">
+        <h2>Write Today's Diary</h2>
+        <p id="today-date"></p>
+        <textarea id="good" placeholder="Good thing you did today"></textarea>
+        <textarea id="good-reason" placeholder="Reason for the good thing"></textarea>
+        <textarea id="bad" placeholder="Bad thing you did today"></textarea>
+        <textarea id="bad-reason" placeholder="Reason for the bad thing"></textarea>
+        <textarea id="content" placeholder="Your diary content"></textarea>
+        <button onclick="saveDiary()">Save Diary</button>
+        <button onclick="editDiary()">Edit Diary</button>
+      </div>
+
+      <!-- View Diary -->
+      <div id="view" class="tab-content">
+        <h2>View Diary by Date</h2>
+        <input type="date" id="view-date">
+        <button onclick="loadDiary()">View</button>
+        <div id="view-result"></div>
+      </div>
+
+      <!-- Angry Mode Tab -->
+      <div id="angry" class="tab-content">
+        <h2>Partner's Diary (Angry Mode)</h2>
+        <div id="angry-result"></div>
+      </div>
+
+      <!-- Set Partner -->
+      <div id="partnerBox">
+        <h3>Link Partner</h3>
+        <input type="text" id="partnerUsername" placeholder="Enter partner's username">
+        <button type="button" onclick="linkPartner()">Link Partner</button>
+        <p id="partnerMessage"></p>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
